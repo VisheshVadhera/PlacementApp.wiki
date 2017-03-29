@@ -53,3 +53,5 @@
 * [Java Generics](http://www.angelikalanger.com/GenericsFAQ/JavaGenericsFAQ.html)
 
 * [Testing](http://blog.sqisland.com/)
+
+* [testing-asynchronous-rxjava-code-using-mockito](https://medium.com/@fabioCollini/testing-asynchronous-rxjava-code-using-mockito-8ad831a16877)
