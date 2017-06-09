@@ -1,1 +1,1 @@
-Welcome to the tpc-stud wiki!
+Welcome to the PlacementApp wiki!
