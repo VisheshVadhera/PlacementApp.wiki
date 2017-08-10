@@ -57,3 +57,4 @@
 * [testing-asynchronous-rxjava-code-using-mockito](https://medium.com/@fabioCollini/testing-asynchronous-rxjava-code-using-mockito-8ad831a16877)
 
 * [SO Documentation](https://stackoverflow.com/documentation)
+http://perspectives.mvdirona.com/
