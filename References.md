@@ -57,4 +57,7 @@
 * [testing-asynchronous-rxjava-code-using-mockito](https://medium.com/@fabioCollini/testing-asynchronous-rxjava-code-using-mockito-8ad831a16877)
 
 * [SO Documentation](https://stackoverflow.com/documentation)
-http://perspectives.mvdirona.com/
+
+* [James Hamilton](http://perspectives.mvdirona.com/)
+
+* [RxJava ObserverOn vs SubscribeOn](http://tomstechnicalblog.blogspot.in/2016/02/rxjava-understanding-observeon-and.html)
